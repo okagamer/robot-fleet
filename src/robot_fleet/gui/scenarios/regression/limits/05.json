@@ -1,0 +1,167 @@
+{
+  "format_version": 1,
+  "name": "Втрата всіх повідомлень · 05",
+  "grid": {
+    "width": 12,
+    "height": 13,
+    "obstacles": [
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        7
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ],
+      [
+        11,
+        12
+      ]
+    ]
+  },
+  "config": {
+    "seed": 2405,
+    "tick_duration": 0.1,
+    "robot_speed": 3,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    },
+    "communication": {
+      "packet_loss": 1
+    }
+  },
+  "robots": [
+    {
+      "id": "r1",
+      "position": [
+        4,
+        9
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r2",
+      "position": [
+        4,
+        11
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r3",
+      "position": [
+        11,
+        3
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r4",
+      "position": [
+        6,
+        3
+      ],
+      "battery": 100
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t01",
+      "position": [
+        10,
+        2
+      ],
+      "priority": 3,
+      "service_duration": 2
+    },
+    {
+      "id": "t02",
+      "position": [
+        3,
+        12
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    },
+    {
+      "id": "t03",
+      "position": [
+        9,
+        1
+      ],
+      "priority": 1,
+      "service_duration": 1
+    },
+    {
+      "id": "t04",
+      "position": [
+        2,
+        7
+      ],
+      "priority": 2,
+      "service_duration": 1.5
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "Док",
+      "position": [
+        0,
+        0
+      ],
+      "capacity": 1,
+      "slots": [
+        [
+          0,
+          0
+        ]
+      ],
+      "charging_rate": 12
+    },
+    {
+      "station_id": "Резерв",
+      "position": [
+        11,
+        12
+      ],
+      "charging_rate": 10
+    }
+  ]
+}

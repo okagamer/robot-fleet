@@ -1,0 +1,6 @@
+run_id,robot_id,distance,energy_consumed,completed_tasks,movement_wait_time,charger_wait_time,charging_time,task_moving_seconds,observed_seconds,utilization,idle_seconds,moving_seconds,working_seconds,waiting_seconds,charging_seconds,failed_seconds,offline_seconds
+loss-4-m4-0,r01,10.0,13.400000000000823,1,5.0,0.0,0.0,11.0,600.0,0.058333333333333334,560.5,11.0,24.0,4.5,0.0,0.0,0.0
+loss-4-m4-0,r02,11.0,18.09999999999981,2,0.0,0.0,0.0,11.0,600.0,0.12833333333333333,523.0,11.0,66.0,0.0,0.0,0.0,0.0
+loss-4-m4-0,r03,7.0,17.600000000000215,2,0.0,0.0,0.0,7.0,600.0,0.14666666666666667,512.0,7.0,81.0,0.0,0.0,0.0,0.0
+loss-4-m4-0,r04,6.0,22.999999999999282,1,0.0,0.0,0.0,6.0,600.0,0.24333333333333335,454.0,6.0,140.0,0.0,0.0,0.0,0.0
+loss-4-m4-0,r05,2.0,12.500000000000668,1,0.0,0.0,0.0,2.0,600.0,0.095,543.0,2.0,55.0,0.0,0.0,0.0,0.0

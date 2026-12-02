@@ -1,0 +1,55 @@
+{
+  "format_version": 1,
+  "name": "Аварійна зміна",
+  "grid": {
+    "width": 15,
+    "height": 10,
+    "obstacles": [
+      [4, 1], [4, 2], [4, 3], [4, 6], [4, 7], [4, 8], [9, 2], [9, 3],
+      [9, 6], [9, 7], [10, 2], [10, 3], [10, 6], [10, 7]
+    ],
+    "chargers": [[0, 0], [14, 9]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [1, 1], "battery": 100},
+    {"id": "r2", "position": [0, 7], "battery": 100},
+    {"id": "r3", "position": [7, 1], "battery": 100},
+    {"id": "r4", "position": [13, 3], "battery": 100},
+    {"id": "r5", "position": [12, 8], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [2, 1], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [0, 4], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [6, 4], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [7, 8], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [8, 2], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [11, 1], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [14, 5], "priority": 4, "service_duration": 1.5},
+    {"id": "t08", "position": [11, 9], "priority": 1, "service_duration": 2.5},
+    {"id": "t09", "position": [6, 7], "priority": 3, "service_duration": 2},
+    {"id": "t10", "position": [2, 8], "priority": 2, "service_duration": 3}
+  ],
+  "stations": [
+    {"station_id": "Захід", "position": [0, 0], "slots": [[0, 0]], "capacity": 1, "charging_rate": 10},
+    {"station_id": "Схід", "position": [14, 9], "slots": [[14, 9]], "capacity": 1, "charging_rate": 10}
+  ],
+  "scheduled_events": [
+    {"at": 2.5, "kind": "ROBOT_FAILURE", "robot_id": "r1"},
+    {"at": 15, "kind": "ROBOT_RESTORE", "robot_id": "r1"}
+  ]
+}

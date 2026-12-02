@@ -1,0 +1,336 @@
+{
+  "config": {
+    "auction": {
+      "aging_interval": 30.0,
+      "bid_window": 0.3,
+      "grant_timeout": 0.5,
+      "lease_duration": 6,
+      "renewal_margin": 2,
+      "retry_delay": 0.1,
+      "weights": {
+        "distance": 1.0,
+        "energy": 1.0,
+        "workload": 1.0
+      }
+    },
+    "charging": {
+      "charge_seek_threshold": 35.0,
+      "critical_battery_threshold": 15.0,
+      "enabled": false,
+      "minimum_bid_battery": 25.0,
+      "occupancy_penalty": 3.0,
+      "queue_penalty": 2.0,
+      "resume_work_threshold": 80.0
+    },
+    "communication": {
+      "jitter": 0.0,
+      "latency": 0.0,
+      "mailbox_capacity": 256,
+      "packet_loss": 0.0,
+      "radius": null
+    },
+    "default_service_duration": 5.0,
+    "energy": {
+      "charging_per_second": 5.0,
+      "idle_per_second": 0.01,
+      "low_battery_percent": 25.0,
+      "movement_per_cell": 0.5,
+      "reserve_percent": 15.0,
+      "restore_percent": 50.0,
+      "working_per_second": 0.1
+    },
+    "motion": {
+      "aging_interval_ticks": 3,
+      "blocked_after_ticks": 60,
+      "deadlock_after_ticks": 10,
+      "enabled": true,
+      "max_substeps": 64,
+      "replan_after_wait_ticks": 5,
+      "yield_hold_ticks": 5
+    },
+    "replan_after_ticks": 10,
+    "robot_speed": 2,
+    "seed": 0,
+    "speed": 1.0,
+    "tick_duration": 0.1
+  },
+  "format_version": 1,
+  "grid": {
+    "chargers": [],
+    "height": 7,
+    "obstacles": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ]
+    ],
+    "width": 9
+  },
+  "name": "m4-collision-demo",
+  "robots": [
+    {
+      "battery": 100,
+      "id": "r1",
+      "position": [
+        1,
+        3
+      ]
+    },
+    {
+      "battery": 80,
+      "id": "r2",
+      "position": [
+        6,
+        3
+      ]
+    },
+    {
+      "battery": 60,
+      "id": "r3",
+      "position": [
+        4,
+        0
+      ]
+    },
+    {
+      "battery": 50,
+      "id": "r4",
+      "position": [
+        4,
+        6
+      ]
+    },
+    {
+      "battery": 40,
+      "id": "r5",
+      "position": [
+        6,
+        4
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "created_at": 0.0,
+      "id": "t1",
+      "position": [
+        8,
+        3
+      ],
+      "priority": 5,
+      "service_duration": 0.5
+    },
+    {
+      "created_at": 0.0,
+      "id": "t2",
+      "position": [
+        0,
+        3
+      ],
+      "priority": 4,
+      "service_duration": 0.5
+    },
+    {
+      "created_at": 0.0,
+      "id": "t3",
+      "position": [
+        4,
+        5
+      ],
+      "priority": 3,
+      "service_duration": 0.5
+    },
+    {
+      "created_at": 0.0,
+      "id": "t4",
+      "position": [
+        4,
+        1
+      ],
+      "priority": 2,
+      "service_duration": 0.5
+    },
+    {
+      "created_at": 0.0,
+      "id": "t5",
+      "position": [
+        1,
+        4
+      ],
+      "priority": 1,
+      "service_duration": 0.5
+    }
+  ]
+}

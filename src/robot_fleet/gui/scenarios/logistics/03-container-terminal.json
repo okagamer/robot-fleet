@@ -1,0 +1,64 @@
+{
+  "format_version": 1,
+  "name": "Контейнерний термінал",
+  "grid": {
+    "width": 20,
+    "height": 12,
+    "obstacles": [
+      [2, 7], [2, 8], [3, 2], [3, 3], [3, 7], [3, 8], [4, 2], [4, 3],
+      [4, 7], [4, 8], [5, 2], [5, 3], [5, 7], [5, 8], [6, 2], [6, 3],
+      [6, 7], [6, 8], [7, 2], [7, 3], [10, 7], [10, 8], [11, 2], [11, 3],
+      [11, 7], [11, 8], [12, 2], [12, 3], [12, 7], [12, 8], [13, 2], [13, 3],
+      [13, 7], [13, 8], [14, 2], [14, 3], [14, 7], [14, 8], [15, 2], [15, 3],
+      [16, 2], [16, 3], [16, 7], [16, 8], [17, 7], [17, 8]
+    ],
+    "chargers": [[0, 0], [19, 11]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 3,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [1, 1], "battery": 100},
+    {"id": "r2", "position": [1, 5], "battery": 100},
+    {"id": "r3", "position": [2, 10], "battery": 100},
+    {"id": "r4", "position": [8, 5], "battery": 100},
+    {"id": "r5", "position": [9, 10], "battery": 100},
+    {"id": "r6", "position": [13, 5], "battery": 100},
+    {"id": "r7", "position": [18, 4], "battery": 100},
+    {"id": "r8", "position": [18, 9], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [0, 4], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [4, 1], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [6, 4], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [8, 2], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [10, 1], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [13, 4], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [17, 2], "priority": 4, "service_duration": 1.5},
+    {"id": "t08", "position": [19, 6], "priority": 1, "service_duration": 2.5},
+    {"id": "t09", "position": [16, 9], "priority": 3, "service_duration": 2},
+    {"id": "t10", "position": [14, 10], "priority": 2, "service_duration": 3},
+    {"id": "t11", "position": [11, 6], "priority": 4, "service_duration": 1.5},
+    {"id": "t12", "position": [9, 7], "priority": 1, "service_duration": 2.5},
+    {"id": "t13", "position": [7, 9], "priority": 3, "service_duration": 2},
+    {"id": "t14", "position": [5, 10], "priority": 2, "service_duration": 3},
+    {"id": "t15", "position": [3, 6], "priority": 4, "service_duration": 1.5},
+    {"id": "t16", "position": [0, 9], "priority": 1, "service_duration": 2.5}
+  ],
+  "stations": [
+    {"station_id": "Захід", "position": [0, 0], "slots": [[0, 0]], "capacity": 1, "charging_rate": 10},
+    {"station_id": "Схід", "position": [19, 11], "slots": [[19, 11]], "capacity": 1, "charging_rate": 10}
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "commands": [],
+  "recoveries": [
+    {
+      "delay": 20.0,
+      "failed_at": 120.0,
+      "failed_robot": "r01",
+      "new_robot": "r07",
+      "reallocated_at": 140.0,
+      "task_id": "t01"
+    }
+  ],
+  "run_id": "failure-3-m4-0",
+  "scenario": {
+    "config": {
+      "auction": {
+        "aging_interval": 30.0,
+        "bid_window": 4,
+        "grant_timeout": 5,
+        "lease_duration": 32,
+        "renewal_margin": 7,
+        "retry_delay": 1,
+        "weights": {
+          "distance": 1.0,
+          "energy": 1.0,
+          "workload": 1.0
+        }
+      },
+      "charging": {
+        "charge_seek_threshold": 35.0,
+        "critical_battery_threshold": 15.0,
+        "enabled": true,
+        "minimum_bid_battery": 25.0,
+        "occupancy_penalty": 3.0,
+        "queue_penalty": 2.0,
+        "resume_work_threshold": 80.0
+      },
+      "communication": {
+        "jitter": 0.0,
+        "latency": 0.0,
+        "mailbox_capacity": 256,
+        "packet_loss": 0.0,
+        "radius": null
+      },
+      "default_service_duration": 5.0,
+      "energy": {
+        "charging_per_second": 5.0,
+        "idle_per_second": 0.01,
+        "low_battery_percent": 25.0,
+        "movement_per_cell": 0.5,
+        "reserve_percent": 15.0,
+        "restore_percent": 50.0,
+        "working_per_second": 0.1
+      },
+      "motion": {
+        "aging_interval_ticks": 5,
+        "blocked_after_ticks": 200,
+        "deadlock_after_ticks": 20,
+        "enabled": true,
+        "max_substeps": 64,
+        "replan_after_wait_ticks": 10,
+        "yield_hold_ticks": 5
+      },
+      "replan_after_ticks": 10,
+      "robot_speed": 1,
+      "seed": 3,
+      "speed": 1.0,
+      "tick_duration": 0.5
+    },
+    "format_version": 1,
+    "grid": {
+      "chargers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "height": 10,
+      "obstacles": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "width": 13
+    },
+    "name": "m7-fleet-10",
+    "robots": [
+      {
+        "battery": 100.0,
+        "id": "r01",
+        "position": [
+          1,
+          2
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r02",
+        "position": [
+          9,
+          2
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r03",
+        "position": [
+          5,
+          7
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r04",
+        "position": [
+          1,
+          7
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r05",
+        "position": [
+          10,
+          7
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r06",
+        "position": [
+          4,
+          2
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r07",
+        "position": [
+          7,
+          2
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r08",
+        "position": [
+          3,
+          7
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r09",
+        "position": [
+          7,
+          7
+        ]
+      },
+      {
+        "battery": 100.0,
+        "id": "r10",
+        "position": [
+          11,
+          4
+        ]
+      }
+    ],
+    "scheduled_events": [
+      {
+        "at": 65,
+        "kind": "TASK_ARRIVAL",
+        "task": {
+          "created_at": 65,
+          "id": "t04",
+          "position": [
+            11,
+            6
+          ],
+          "priority": 1,
+          "service_duration": 55
+        }
+      },
+      {
+        "at": 108,
+        "kind": "TASK_ARRIVAL",
+        "task": {
+          "created_at": 108,
+          "id": "t05",
+          "position": [
+            3,
+            2
+          ],
+          "priority": 1,
+          "service_duration": 45
+        }
+      },
+      {
+        "at": 120.0,
+        "kind": "ROBOT_FAILURE",
+        "robot_id": "r01"
+      },
+      {
+        "at": 180,
+        "kind": "TASK_ARRIVAL",
+        "task": {
+          "created_at": 180,
+          "id": "t06",
+          "position": [
+            8,
+            6
+          ],
+          "priority": 1,
+          "service_duration": 30
+        }
+      },
+      {
+        "at": 300,
+        "kind": "TASK_ARRIVAL",
+        "task": {
+          "created_at": 300,
+          "id": "t07",
+          "position": [
+            4,
+            4
+          ],
+          "priority": 1,
+          "service_duration": 36
+        }
+      }
+    ],
+    "tasks": [
+      {
+        "created_at": 0.0,
+        "id": "t01",
+        "position": [
+          2,
+          2
+        ],
+        "priority": 10,
+        "service_duration": 140
+      },
+      {
+        "created_at": 0.0,
+        "id": "t02",
+        "position": [
+          10,
+          3
+        ],
+        "priority": 1,
+        "service_duration": 24
+      },
+      {
+        "created_at": 0.0,
+        "id": "t03",
+        "position": [
+          4,
+          7
+        ],
+        "priority": 1,
+        "service_duration": 36
+      }
+    ]
+  },
+  "timing_warnings": []
+}

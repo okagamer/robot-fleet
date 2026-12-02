@@ -1,0 +1,640 @@
+[
+  {
+    "path": "aisles/01.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "aisles/02.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6
+  },
+  {
+    "path": "aisles/03.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "aisles/04.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "aisles/05.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4
+  },
+  {
+    "path": "aisles/06.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "aisles/07.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6
+  },
+  {
+    "path": "aisles/08.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "aisles/09.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "aisles/10.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4
+  },
+  {
+    "path": "aisles/11.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "crossings/01.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "crossings/02.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6
+  },
+  {
+    "path": "crossings/03.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "crossings/04.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "crossings/05.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4
+  },
+  {
+    "path": "crossings/06.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "crossings/07.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6
+  },
+  {
+    "path": "crossings/08.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "crossings/09.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "crossings/10.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4
+  },
+  {
+    "path": "crossings/11.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "loops/01.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "loops/02.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6
+  },
+  {
+    "path": "loops/03.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "loops/04.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "loops/05.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4
+  },
+  {
+    "path": "loops/06.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "loops/07.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6
+  },
+  {
+    "path": "loops/08.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "loops/09.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "loops/10.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4
+  },
+  {
+    "path": "loops/11.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "switchbacks/01.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "switchbacks/02.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6
+  },
+  {
+    "path": "switchbacks/03.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "switchbacks/04.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "switchbacks/05.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4
+  },
+  {
+    "path": "switchbacks/06.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "switchbacks/07.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6
+  },
+  {
+    "path": "switchbacks/08.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "switchbacks/09.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "switchbacks/10.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4
+  },
+  {
+    "path": "switchbacks/11.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5
+  },
+  {
+    "path": "charging/01.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5,
+    "charges": 3
+  },
+  {
+    "path": "charging/02.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6,
+    "charges": 3
+  },
+  {
+    "path": "charging/03.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7,
+    "charges": 3
+  },
+  {
+    "path": "charging/04.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8,
+    "charges": 3
+  },
+  {
+    "path": "charging/05.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4,
+    "charges": 3
+  },
+  {
+    "path": "charging/06.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5,
+    "charges": 3
+  },
+  {
+    "path": "charging/07.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6,
+    "charges": 3
+  },
+  {
+    "path": "charging/08.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7,
+    "charges": 3
+  },
+  {
+    "path": "charging/09.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8,
+    "charges": 3
+  },
+  {
+    "path": "charging/10.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4,
+    "charges": 3
+  },
+  {
+    "path": "charging/11.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5,
+    "charges": 3
+  },
+  {
+    "path": "arrivals/01.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "arrivals/02.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 9,
+    "total": 9
+  },
+  {
+    "path": "arrivals/03.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 10,
+    "total": 10
+  },
+  {
+    "path": "arrivals/04.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 11,
+    "total": 11
+  },
+  {
+    "path": "arrivals/05.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "arrivals/06.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "arrivals/07.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 9,
+    "total": 9
+  },
+  {
+    "path": "arrivals/08.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 10,
+    "total": 10
+  },
+  {
+    "path": "arrivals/09.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 11,
+    "total": 11
+  },
+  {
+    "path": "arrivals/10.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7
+  },
+  {
+    "path": "arrivals/11.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8
+  },
+  {
+    "path": "recovery/01.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/02.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/03.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/04.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/05.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/06.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/07.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 6,
+    "total": 6,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/08.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 7,
+    "total": 7,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/09.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 8,
+    "total": 8,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/10.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 4,
+    "total": 4,
+    "reassignments": 1
+  },
+  {
+    "path": "recovery/11.json",
+    "max_time": 75,
+    "status": "COMPLETED",
+    "completed": 5,
+    "total": 5,
+    "reassignments": 1
+  },
+  {
+    "path": "limits/01.json",
+    "max_time": 30,
+    "status": "TIME_LIMIT",
+    "completed": 4,
+    "total": 5
+  },
+  {
+    "path": "limits/02.json",
+    "max_time": 30,
+    "status": "TIME_LIMIT",
+    "completed": 5,
+    "total": 6
+  },
+  {
+    "path": "limits/03.json",
+    "max_time": 30,
+    "status": "TIME_LIMIT",
+    "completed": 6,
+    "total": 7
+  },
+  {
+    "path": "limits/04.json",
+    "max_time": 30,
+    "status": "TIME_LIMIT",
+    "completed": 7,
+    "total": 8
+  },
+  {
+    "path": "limits/05.json",
+    "max_time": 30,
+    "status": "TIME_LIMIT",
+    "completed": 0,
+    "total": 4
+  },
+  {
+    "path": "limits/06.json",
+    "max_time": 30,
+    "status": "TIME_LIMIT",
+    "completed": 0,
+    "total": 5
+  },
+  {
+    "path": "limits/07.json",
+    "max_time": 30,
+    "status": "TIME_LIMIT",
+    "completed": 0,
+    "total": 6
+  },
+  {
+    "path": "limits/08.json",
+    "max_time": 30,
+    "status": "TIME_LIMIT",
+    "completed": 0,
+    "total": 7
+  },
+  {
+    "path": "limits/09.json",
+    "max_time": 30,
+    "status": "BLOCKED",
+    "completed": 0,
+    "total": 1
+  },
+  {
+    "path": "limits/10.json",
+    "max_time": 30,
+    "status": "BLOCKED",
+    "completed": 0,
+    "total": 1
+  },
+  {
+    "path": "limits/11.json",
+    "max_time": 30,
+    "status": "BLOCKED",
+    "completed": 0,
+    "total": 1
+  }
+]

@@ -1,0 +1,8 @@
+# Preserve exact research bytes, including CSV row endings, across checkout platforms.
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.jsonl -text
+results/** -text
+*.whl binary
+*.pdf binary
+*.png binary

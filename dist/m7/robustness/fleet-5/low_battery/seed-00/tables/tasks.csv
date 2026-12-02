@@ -1,0 +1,8 @@
+run_id,task_id,status,assigned_robot,created_at,assigned_at,started_at,completed_at,attempts,waiting_seconds,completion_seconds,censored
+baseline-0-m4-0,t01,WAITING,,0.0,,,,0,600.0,,1
+baseline-0-m4-0,t02,WAITING,,0.0,,,,0,600.0,,1
+baseline-0-m4-0,t03,WAITING,,0.0,,,,0,600.0,,1
+baseline-0-m4-0,t04,WAITING,,65,,,,0,535.0,,1
+baseline-0-m4-0,t05,WAITING,,108,,,,0,492.0,,1
+baseline-0-m4-0,t06,WAITING,,180,,,,0,420.0,,1
+baseline-0-m4-0,t07,WAITING,,300,,,,0,300.0,,1

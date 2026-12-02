@@ -1,0 +1,21 @@
+{
+  "concurrent_workers": 5,
+  "identity": {
+    "condition": "latency",
+    "group": "primary",
+    "horizon": 600,
+    "python": "3.12.14",
+    "seed": 7,
+    "size": 3,
+    "source_sha256": "bd90af2d17129e60f4c9b019e68b66b65d2faec600395dbe287cb5a17e7a6fb9"
+  },
+  "machine": {
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400F @ 2.60GHz",
+    "installed_ram_bytes": 16584929280,
+    "logical_cpus": 12,
+    "platform": "Linux-7.3.6-zen1-1-zen-x86_64-with-glibc2.44",
+    "python": "3.12.14",
+    "robot_fleet": "0.1.0"
+  },
+  "wall_seconds": 6.650098726999204
+}

@@ -1,0 +1,189 @@
+{
+  "format_version": 1,
+  "name": "Перехрестя · 06",
+  "grid": {
+    "width": 13,
+    "height": 10,
+    "obstacles": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        7
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ],
+      [
+        12,
+        9
+      ]
+    ]
+  },
+  "config": {
+    "seed": 1806,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {
+      "id": "r1",
+      "position": [
+        0,
+        9
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r2",
+      "position": [
+        9,
+        1
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r3",
+      "position": [
+        5,
+        4
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r4",
+      "position": [
+        11,
+        8
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r5",
+      "position": [
+        8,
+        8
+      ],
+      "battery": 100
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t01",
+      "position": [
+        8,
+        3
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    },
+    {
+      "id": "t02",
+      "position": [
+        12,
+        6
+      ],
+      "priority": 1,
+      "service_duration": 1
+    },
+    {
+      "id": "t03",
+      "position": [
+        5,
+        5
+      ],
+      "priority": 2,
+      "service_duration": 1.5
+    },
+    {
+      "id": "t04",
+      "position": [
+        1,
+        2
+      ],
+      "priority": 3,
+      "service_duration": 2
+    },
+    {
+      "id": "t05",
+      "position": [
+        5,
+        0
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "Док",
+      "position": [
+        0,
+        0
+      ],
+      "capacity": 1,
+      "slots": [
+        [
+          0,
+          0
+        ]
+      ],
+      "charging_rate": 10
+    },
+    {
+      "station_id": "Резерв",
+      "position": [
+        12,
+        9
+      ],
+      "charging_rate": 10
+    }
+  ]
+}

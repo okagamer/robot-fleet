@@ -1,0 +1,8 @@
+run_id,task_id,status,assigned_robot,created_at,assigned_at,started_at,completed_at,attempts,waiting_seconds,completion_seconds,censored
+latency-6-m4-0,t01,COMPLETED,r01,0.0,5.0,6.0,147.0,1,5.0,147.0,0
+latency-6-m4-0,t02,COMPLETED,r03,0.0,5.5,14.5,40.0,1,5.5,40.0,0
+latency-6-m4-0,t03,COMPLETED,r02,0.0,11.0,21.0,58.5,1,11.0,58.5,0
+latency-6-m4-0,t04,COMPLETED,r03,65,71.0,75.0,131.0,1,6.0,66.0,0
+latency-6-m4-0,t05,COMPLETED,r02,108,114.5,120.5,166.5,1,6.5,58.5,0
+latency-6-m4-0,t06,COMPLETED,r03,180,186.5,189.5,221.0,1,6.5,41.0,0
+latency-6-m4-0,t07,COMPLETED,r01,300,305.5,315.0,353.0,1,5.5,53.0,0

@@ -1,0 +1,96 @@
+{
+  "period": "Перші 12 місяців після рішення про комерціалізацію",
+  "currency": "UAH",
+  "price_before_vat": 36000,
+  "corporate_income_tax": 0.18,
+  "tax_source": "https://zakon.rada.gov.ua/laws/show/2755-17#Text",
+  "tax_basis": "Сценарний додатний операційний результат року до стартових витрат",
+  "startup_costs": {
+    "release_engineering": 42000,
+    "teaching_materials": 33000,
+    "pilot_and_interviews": 22000,
+    "rights_review_and_contracts": 13000,
+    "reserve": 10000
+  },
+  "fixed_monthly": {
+    "release_support": 12000,
+    "teaching_maintenance": 5000,
+    "demonstrations_and_outreach": 4000,
+    "administration": 2000
+  },
+  "variable_per_contract": {
+    "installation_4h_x_650": 2600,
+    "support_5h_x_650": 3250,
+    "materials_and_extra_logistics": 718
+  },
+  "collection_rate_of_revenue": 0.012,
+  "maximum_onboardings_per_month": 2,
+  "market_counts": {
+    "PAM": [
+      400,
+      500,
+      650
+    ],
+    "TAM": [
+      70,
+      100,
+      130
+    ],
+    "SAM": [
+      25,
+      36,
+      45
+    ]
+  },
+  "market_counts_basis": "Гіпотетичні діапазони організацій. Реєстр ЄДЕБО — джерело для майбутньої ідентифікації українських закладів, а не підтвердження чисел або платоспроможного попиту.",
+  "monthly_sales": {
+    "low": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "base": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2
+    ],
+    "high": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "pilot_sensitivity": {
+    "qualified_demonstrations_base": 24,
+    "additional_hours_per_contract": 2,
+    "cost_per_additional_hour": 650,
+    "basis": "План пілота. Дві додаткові години — перевірка чутливості. Ставка повторює норматив установки й підтримки. Демонстрації та договори є припущеннями."
+  }
+}

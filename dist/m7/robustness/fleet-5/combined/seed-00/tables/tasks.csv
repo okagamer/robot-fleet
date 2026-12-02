@@ -1,0 +1,8 @@
+run_id,task_id,status,assigned_robot,created_at,assigned_at,started_at,completed_at,attempts,waiting_seconds,completion_seconds,censored
+failure-0-m4-0,t01,ASSIGNED,r03,0.0,142.5,,,2,13.0,,1
+failure-0-m4-0,t02,COMPLETED,r02,0.0,5.0,7.0,33.5,1,5.0,33.5,0
+failure-0-m4-0,t03,COMPLETED,r03,0.0,5.0,6.0,43.5,1,5.0,43.5,0
+failure-0-m4-0,t04,COMPLETED,r02,65,73.5,77.5,135.5,1,8.5,70.5,0
+failure-0-m4-0,t05,COMPLETED,r04,108,116.0,123.0,169.5,1,8.0,61.5,0
+failure-0-m4-0,t06,WAITING,,180,,,,0,420.0,,1
+failure-0-m4-0,t07,WAITING,,300,,,,0,300.0,,1

@@ -1,0 +1,45 @@
+{
+  "format_version": 1,
+  "name": "Сортувальний майданчик",
+  "grid": {
+    "width": 11,
+    "height": 8,
+    "obstacles": [[3, 2], [3, 3], [4, 2], [4, 3], [6, 4], [6, 5], [7, 4], [7, 5], [8, 2], [9, 2]],
+    "chargers": [[0, 0], [10, 7]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [0, 2], "battery": 100},
+    {"id": "r2", "position": [1, 5], "battery": 100},
+    {"id": "r3", "position": [10, 1], "battery": 100},
+    {"id": "r4", "position": [9, 6], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [2, 1], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [5, 1], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [7, 2], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [10, 4], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [8, 7], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [5, 6], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [3, 5], "priority": 4, "service_duration": 1.5},
+    {"id": "t08", "position": [0, 7], "priority": 1, "service_duration": 2.5}
+  ],
+  "stations": [
+    {"station_id": "Захід", "position": [0, 0], "slots": [[0, 0]], "capacity": 1, "charging_rate": 10},
+    {"station_id": "Схід", "position": [10, 7], "slots": [[10, 7]], "capacity": 1, "charging_rate": 10}
+  ]
+}

@@ -1,0 +1,4 @@
+run_id,robot_id,distance,energy_consumed,completed_tasks,movement_wait_time,charger_wait_time,charging_time,task_moving_seconds,observed_seconds,utilization,idle_seconds,moving_seconds,working_seconds,waiting_seconds,charging_seconds,failed_seconds,offline_seconds
+baseline-5-m4-0,r01,1.0,20.499999999999297,1,0.0,0.0,0.0,1.0,600.0,0.235,459.0,1.0,140.0,0.0,0.0,0.0,0.0
+baseline-5-m4-0,r02,9.0,21.399999999999455,3,0.0,0.0,0.0,9.0,600.0,0.19666666666666666,482.0,9.0,109.0,0.0,0.0,0.0,0.0
+baseline-5-m4-0,r03,10.0,22.6999999999998,3,0.0,0.0,0.0,10.0,600.0,0.21166666666666667,473.0,10.0,117.0,0.0,0.0,0.0,0.0

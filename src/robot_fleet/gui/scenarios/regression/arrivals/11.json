@@ -1,0 +1,217 @@
+{
+  "format_version": 1,
+  "name": "Нові завдання · 11",
+  "grid": {
+    "width": 13,
+    "height": 9,
+    "obstacles": [
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ],
+      [
+        12,
+        8
+      ]
+    ]
+  },
+  "config": {
+    "seed": 2211,
+    "tick_duration": 0.1,
+    "robot_speed": 3,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {
+      "id": "r1",
+      "position": [
+        4,
+        2
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r2",
+      "position": [
+        7,
+        5
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r3",
+      "position": [
+        6,
+        7
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r4",
+      "position": [
+        7,
+        7
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r5",
+      "position": [
+        5,
+        0
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r6",
+      "position": [
+        1,
+        4
+      ],
+      "battery": 100
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t01",
+      "position": [
+        8,
+        4
+      ],
+      "priority": 1,
+      "service_duration": 1
+    },
+    {
+      "id": "t02",
+      "position": [
+        10,
+        5
+      ],
+      "priority": 2,
+      "service_duration": 1.5
+    },
+    {
+      "id": "t03",
+      "position": [
+        3,
+        1
+      ],
+      "priority": 3,
+      "service_duration": 2
+    },
+    {
+      "id": "t04",
+      "position": [
+        3,
+        4
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    },
+    {
+      "id": "t05",
+      "position": [
+        5,
+        2
+      ],
+      "priority": 1,
+      "service_duration": 1
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "Док",
+      "position": [
+        0,
+        0
+      ],
+      "capacity": 1,
+      "slots": [
+        [
+          0,
+          0
+        ]
+      ],
+      "charging_rate": 12
+    },
+    {
+      "station_id": "Резерв",
+      "position": [
+        12,
+        8
+      ],
+      "charging_rate": 10
+    }
+  ],
+  "scheduled_events": [
+    {
+      "at": 8,
+      "kind": "TASK_ARRIVAL",
+      "task": {
+        "id": "t06",
+        "position": [
+          1,
+          3
+        ],
+        "priority": 7,
+        "service_duration": 2,
+        "created_at": 8
+      }
+    },
+    {
+      "at": 11,
+      "kind": "TASK_ARRIVAL",
+      "task": {
+        "id": "t07",
+        "position": [
+          11,
+          5
+        ],
+        "priority": 8,
+        "service_duration": 2,
+        "created_at": 11
+      }
+    },
+    {
+      "at": 14,
+      "kind": "TASK_ARRIVAL",
+      "task": {
+        "id": "t08",
+        "position": [
+          5,
+          5
+        ],
+        "priority": 9,
+        "service_duration": 2,
+        "created_at": 14
+      }
+    }
+  ]
+}

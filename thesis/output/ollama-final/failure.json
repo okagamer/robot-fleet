@@ -1,0 +1,101 @@
+{
+  "scenario_file": "m3_failure_demo.json",
+  "scenario": "m3-failure-demo",
+  "seed": 42,
+  "status": "COMPLETED",
+  "simulation_wall_seconds": 2.593121298999904,
+  "facts": {
+    "elapsed": 99.1,
+    "robots": 5,
+    "steps": 991,
+    "tasks": 10,
+    "completed": 10,
+    "completion_rate": 100.0,
+    "waiting": 0,
+    "assigned": 0,
+    "in_progress": 0,
+    "failed_tasks": 0,
+    "censored": 0,
+    "avg_wait": 30.8,
+    "avg_completion": 51.61,
+    "makespan": 99.0,
+    "utilization": 40.766902119071645,
+    "idle": 250.39999999999998,
+    "distance": 117.0,
+    "energy": 71.51500000002595,
+    "charge_sessions": 0,
+    "charge_time": 0.0,
+    "charge_queue": 0.0,
+    "energy_failures": 0,
+    "battery_releases": 0,
+    "faults": 1,
+    "failed_robots": 0,
+    "offline": 0,
+    "restored": 1,
+    "disconnections": 2,
+    "links_down": 0,
+    "messages_sent": 3734,
+    "messages_delivered": 3367,
+    "dropped": 367,
+    "messages_pending": 0,
+    "maintenance": 0,
+    "conflicts": 0,
+    "denied": 0,
+    "swaps": 0,
+    "motion_wait": 0.0,
+    "deadlocks": 0,
+    "resolved": 0,
+    "conflict_replans": 0,
+    "motion_stops": 0,
+    "reassignments": 1,
+    "expired": 1,
+    "recoveries": 1,
+    "recovery_delay": 9.0
+  },
+  "requested_model": "qwen3.5:9b",
+  "requested_options": {
+    "temperature": 0.1,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "disable_thinking_if_supported": true,
+  "report_mode": "ollama",
+  "generation": {
+    "runtime": "0.34.2",
+    "model": {
+      "name": "qwen3.5:9b",
+      "digest": "85879493124988ce76ff36a6ac583504cc8d893727db6a0c4f9992a079e6ca49",
+      "quantization": "Q4_K_M"
+    },
+    "seconds": 4.382526594999945,
+    "parameters": [
+      [
+        "temperature",
+        0.1
+      ],
+      [
+        "num_ctx",
+        8192
+      ],
+      [
+        "num_predict",
+        2048
+      ],
+      [
+        "think",
+        false
+      ]
+    ]
+  },
+  "notice": "",
+  "probe_and_generation_seconds": 4.538567656998566,
+  "ollama_version": "0.34.2",
+  "installed_models": [
+    "qwen3.5:9b",
+    "gemma4:12b",
+    "hf.co/prism-ml/Ternary-Bonsai-2-27B-gguf:Q2_0",
+    "hf.co/prism-ml/Ternary-Bonsai-2-27B-gguf:TQ1_0",
+    "qwen2.5-coder:14b"
+  ],
+  "generation_requested": true
+}

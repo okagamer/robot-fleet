@@ -1,0 +1,271 @@
+{
+  "format_version": 1,
+  "grid": {
+    "width": 13,
+    "height": 10,
+    "obstacles": [
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "chargers": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        10,
+        9
+      ]
+    ]
+  },
+  "config": {
+    "tick_duration": 0.5,
+    "robot_speed": 1,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 4,
+      "grant_timeout": 5,
+      "lease_duration": 32,
+      "renewal_margin": 7,
+      "retry_delay": 1
+    }
+  },
+  "tasks": [
+    {
+      "id": "t01",
+      "position": [
+        2,
+        2
+      ],
+      "priority": 10,
+      "service_duration": 140
+    },
+    {
+      "id": "t02",
+      "position": [
+        10,
+        3
+      ],
+      "service_duration": 24
+    },
+    {
+      "id": "t03",
+      "position": [
+        4,
+        7
+      ],
+      "service_duration": 36
+    }
+  ],
+  "scheduled_events": [
+    {
+      "kind": "TASK_ARRIVAL",
+      "at": 65,
+      "task": {
+        "id": "t04",
+        "position": [
+          11,
+          6
+        ],
+        "created_at": 65,
+        "service_duration": 55
+      }
+    },
+    {
+      "kind": "TASK_ARRIVAL",
+      "at": 108,
+      "task": {
+        "id": "t05",
+        "position": [
+          3,
+          2
+        ],
+        "created_at": 108,
+        "service_duration": 45
+      }
+    },
+    {
+      "kind": "TASK_ARRIVAL",
+      "at": 180,
+      "task": {
+        "id": "t06",
+        "position": [
+          8,
+          6
+        ],
+        "created_at": 180,
+        "service_duration": 30
+      }
+    },
+    {
+      "kind": "TASK_ARRIVAL",
+      "at": 300,
+      "task": {
+        "id": "t07",
+        "position": [
+          4,
+          4
+        ],
+        "created_at": 300,
+        "service_duration": 36
+      }
+    }
+  ],
+  "name": "m7-fleet-10",
+  "robots": [
+    {
+      "id": "r01",
+      "position": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "r02",
+      "position": [
+        9,
+        2
+      ]
+    },
+    {
+      "id": "r03",
+      "position": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "r04",
+      "position": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "r05",
+      "position": [
+        10,
+        7
+      ]
+    },
+    {
+      "id": "r06",
+      "position": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "r07",
+      "position": [
+        7,
+        2
+      ]
+    },
+    {
+      "id": "r08",
+      "position": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "r09",
+      "position": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "r10",
+      "position": [
+        11,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "name": "m3-failure-demo",
+  "grid": {
+    "width": 20,
+    "height": 20,
+    "obstacles": [[9,2],[9,3],[9,4],[9,5],[9,7],[9,8],[9,9],[9,10],[9,11],[9,12],[9,14],[9,15],[9,16],[9,17]],
+    "chargers": [[1,1],[18,18]]
+  },
+  "config": {"seed": 42, "tick_duration": 0.1, "robot_speed": 1.0},
+  "robots": [
+    {"id":"r1", "position":[1,1]},
+    {"id":"r2", "position":[18,1]},
+    {"id":"r3", "position":[1,18]},
+    {"id":"r4", "position":[18,18]},
+    {"id":"r5", "position":[10,1]}
+  ],
+  "tasks": [
+    {"id":"t01", "position":[3,15], "priority":4, "service_duration":25},
+    {"id":"t02", "position":[15,3], "priority":3, "service_duration":8},
+    {"id":"t03", "position":[7,7], "priority":2, "service_duration":5},
+    {"id":"t04", "position":[14,15], "priority":2, "service_duration":6},
+    {"id":"t05", "position":[4,4], "priority":2, "service_duration":4},
+    {"id":"t06", "position":[11,7], "priority":1, "service_duration":7},
+    {"id":"t07", "position":[5,11], "priority":1, "service_duration":4},
+    {"id":"t08", "position":[17,8], "priority":1, "service_duration":5},
+    {"id":"t09", "position":[6,17], "priority":1, "service_duration":9}
+  ],
+  "scheduled_events": [
+    {"at":12, "kind":"ROBOT_FAILURE", "robot_id":"r3"},
+    {"at":55, "kind":"ROBOT_RESTORE", "robot_id":"r3"},
+    {"at":70, "kind":"TASK_ARRIVAL", "robot_id":"r5", "task":{"id":"t10", "position":[16,10], "created_at":70, "service_duration":8}}
+  ]
+}

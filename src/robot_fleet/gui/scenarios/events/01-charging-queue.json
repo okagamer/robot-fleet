@@ -1,0 +1,42 @@
+{
+  "format_version": 1,
+  "name": "Черга на заряджання",
+  "grid": {
+    "width": 13,
+    "height": 9,
+    "obstacles": [[4, 2], [4, 3], [4, 4], [7, 4], [8, 4], [9, 4], [10, 6], [11, 6]],
+    "chargers": [[0, 0]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [0, 1], "battery": 20},
+    {"id": "r2", "position": [1, 0], "battery": 22},
+    {"id": "r3", "position": [2, 0], "battery": 28},
+    {"id": "r4", "position": [11, 7], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [4, 1], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [7, 1], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [10, 2], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [12, 4], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [8, 7], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [6, 5], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [3, 6], "priority": 4, "service_duration": 1.5},
+    {"id": "t08", "position": [2, 8], "priority": 1, "service_duration": 2.5}
+  ],
+  "stations": [{"station_id": "Док", "position": [0, 0], "slots": [[0, 0]], "capacity": 1, "charging_rate": 10}]
+}

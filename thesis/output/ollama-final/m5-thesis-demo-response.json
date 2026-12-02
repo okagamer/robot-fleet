@@ -1,0 +1,17 @@
+{
+  "model": "qwen3.5:9b",
+  "created_at": "2026-11-29T15:11:31.683671015Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"items\": [\n    {\n      \"id\": \"completed_run\",\n      \"refs\": [\"completed\", \"avg_completion\"]\n    },\n    {\n      \"id\": \"workload\",\n      \"refs\": [\"tasks\", \"completed\", \"utilization\"]\n    },\n    {\n      \"id\": \"queue\",\n      \"refs\": [\"charge_queue\", \"charge_sessions\", \"utilization\"]\n    },\n    {\n      \"id\": \"capacity\",\n      \"refs\": [\"charge_sessions\", \"charge_queue\", \"completion_rate\"]\n    },\n    {\n      \"id\": \"congestion\",\n      \"refs\": [\"denied\", \"motion_wait\", \"deadlocks\"]\n    },\n    {\n      \"id\": \"map\",\n      \"refs\": [\"denied\", \"deadlocks\", \"motion_wait\"]\n    },\n    {\n      \"id\": \"paired\",\n      \"refs\": [\"completion_rate\", \"utilization\", \"elapsed\"]\n    }\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 11162931548,
+  "load_duration": 6985531748,
+  "prompt_eval_count": 1672,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 853448000,
+  "eval_count": 225,
+  "eval_duration": 3312198000
+}

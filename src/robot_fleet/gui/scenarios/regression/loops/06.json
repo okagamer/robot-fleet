@@ -1,0 +1,289 @@
+{
+  "format_version": 1,
+  "name": "Кільцевий об’їзд · 06",
+  "grid": {
+    "width": 13,
+    "height": 11,
+    "obstacles": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ],
+      [
+        12,
+        10
+      ]
+    ]
+  },
+  "config": {
+    "seed": 1906,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {
+      "id": "r1",
+      "position": [
+        8,
+        10
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r2",
+      "position": [
+        1,
+        7
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r3",
+      "position": [
+        8,
+        8
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r4",
+      "position": [
+        6,
+        9
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r5",
+      "position": [
+        8,
+        0
+      ],
+      "battery": 100
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t01",
+      "position": [
+        2,
+        7
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    },
+    {
+      "id": "t02",
+      "position": [
+        1,
+        0
+      ],
+      "priority": 1,
+      "service_duration": 1
+    },
+    {
+      "id": "t03",
+      "position": [
+        1,
+        5
+      ],
+      "priority": 2,
+      "service_duration": 1.5
+    },
+    {
+      "id": "t04",
+      "position": [
+        12,
+        4
+      ],
+      "priority": 3,
+      "service_duration": 2
+    },
+    {
+      "id": "t05",
+      "position": [
+        1,
+        8
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "Док",
+      "position": [
+        0,
+        0
+      ],
+      "capacity": 1,
+      "slots": [
+        [
+          0,
+          0
+        ]
+      ],
+      "charging_rate": 10
+    },
+    {
+      "station_id": "Резерв",
+      "position": [
+        12,
+        10
+      ],
+      "charging_rate": 10
+    }
+  ]
+}

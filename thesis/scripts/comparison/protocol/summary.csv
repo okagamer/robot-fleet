@@ -1,0 +1,11 @@
+condition,method,runs,planned,completed,full,conflicting_runs,conflict_task_ticks,terminal_task_ticks,sent
+normal,quorum,4,45,45,4,0,0,0,7334
+normal,contract,4,45,45,4,0,0,0,6455
+loss10,quorum,12,135,131,10,0,0,0,29921
+loss10,contract,12,135,127,8,2,66,2,31026
+loss20,quorum,12,135,129,9,0,0,0,35647
+loss20,contract,12,135,131,10,3,116,9,26826
+loss30,quorum,12,135,132,10,0,0,0,34791
+loss30,contract,12,135,131,10,4,266,44,26785
+failure,quorum,4,45,39,0,0,0,0,10144
+failure,contract,4,45,39,0,0,0,0,9265

@@ -1,0 +1,115 @@
+{
+  "pilot_sensitivity": {
+    "base_demo_to_contract_pct": "50.00",
+    "recovery_demo_to_contract_pct": "62.50",
+    "budget_per_demo": "2000.00",
+    "outreach_budget_per_contract": "4000.00",
+    "margin_with_extra_support": "27700.00",
+    "base_after_tax_reduction": "12792.00"
+  },
+  "annual": {
+    "low": {
+      "contracts": 6,
+      "revenue": "216000",
+      "variable": "42000.000",
+      "fixed": "276000",
+      "pre_tax": "-102000.000",
+      "tax": "0.00",
+      "operating_after_tax": "-102000.000",
+      "after_startup": "-222000.000",
+      "roi_pct": "-185.00"
+    },
+    "base": {
+      "contracts": 12,
+      "revenue": "432000",
+      "variable": "84000.000",
+      "fixed": "276000",
+      "pre_tax": "72000.000",
+      "tax": "12960.00",
+      "operating_after_tax": "59040.000",
+      "after_startup": "-60960.000",
+      "roi_pct": "-50.80"
+    },
+    "high": {
+      "contracts": 18,
+      "revenue": "648000",
+      "variable": "126000.000",
+      "fixed": "276000",
+      "pre_tax": "246000.000",
+      "tax": "44280.00",
+      "operating_after_tax": "201720.000",
+      "after_startup": "81720.000",
+      "roi_pct": "68.10"
+    }
+  },
+  "market_revenue": {
+    "PAM": [
+      14400000,
+      18000000,
+      23400000
+    ],
+    "TAM": [
+      2520000,
+      3600000,
+      4680000
+    ],
+    "SAM": [
+      900000,
+      1296000,
+      1620000
+    ],
+    "SOM": [
+      216000,
+      432000,
+      648000
+    ]
+  },
+  "margin": "29000.000",
+  "operating_break_even_contracts": "10",
+  "operating_break_even_uah": "342620.69",
+  "first_year_recovery_contracts": "15",
+  "sensitivity": {
+    "32400": {
+      "contracts": 12,
+      "revenue": "388800",
+      "variable": "83481.600",
+      "fixed": "276000",
+      "pre_tax": "29318.400",
+      "tax": "5277.31",
+      "operating_after_tax": "24041.090",
+      "after_startup": "-95958.910",
+      "roi_pct": "-79.97"
+    },
+    "36000": {
+      "contracts": 12,
+      "revenue": "432000",
+      "variable": "84000.000",
+      "fixed": "276000",
+      "pre_tax": "72000.000",
+      "tax": "12960.00",
+      "operating_after_tax": "59040.000",
+      "after_startup": "-60960.000",
+      "roi_pct": "-50.80"
+    },
+    "39600": {
+      "contracts": 12,
+      "revenue": "475200",
+      "variable": "84518.400",
+      "fixed": "276000",
+      "pre_tax": "114681.600",
+      "tax": "20642.69",
+      "operating_after_tax": "94038.910",
+      "after_startup": "-25961.090",
+      "roi_pct": "-21.63"
+    }
+  },
+  "base_funding_gap_ua": "166000.00",
+  "low_funding_gap_ua": "240000.00",
+  "base_price_to_recover_startup": "42270.37",
+  "base_fixed_cost_ceiling_per_month": "16804.88",
+  "base_with_one_month_collection_delay": {
+    "closing_cash": "-132960.00",
+    "peak_cash_gap": "196000.00",
+    "receivable_at_year_end": "72000.00"
+  }
+}

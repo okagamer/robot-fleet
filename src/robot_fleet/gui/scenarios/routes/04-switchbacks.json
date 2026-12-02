@@ -1,0 +1,49 @@
+{
+  "format_version": 1,
+  "name": "Змійка між перегородками",
+  "grid": {
+    "width": 17,
+    "height": 12,
+    "obstacles": [
+      [4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6], [4, 7],
+      [4, 8], [8, 3], [8, 4], [8, 5], [8, 6], [8, 7], [8, 8], [8, 9],
+      [8, 10], [8, 11], [12, 0], [12, 1], [12, 2], [12, 3], [12, 4], [12, 5],
+      [12, 6], [12, 7], [12, 8]
+    ],
+    "chargers": [[0, 0], [16, 11]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 3,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [1, 1], "battery": 100},
+    {"id": "r2", "position": [6, 4], "battery": 100},
+    {"id": "r3", "position": [14, 10], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [2, 7], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [3, 9], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [5, 8], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [7, 2], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [9, 3], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [10, 8], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [13, 9], "priority": 4, "service_duration": 1.5},
+    {"id": "t08", "position": [15, 3], "priority": 1, "service_duration": 2.5}
+  ],
+  "stations": [
+    {"station_id": "Захід", "position": [0, 0], "slots": [[0, 0]], "capacity": 1, "charging_rate": 10},
+    {"station_id": "Схід", "position": [16, 11], "slots": [[16, 11]], "capacity": 1, "charging_rate": 10}
+  ]
+}

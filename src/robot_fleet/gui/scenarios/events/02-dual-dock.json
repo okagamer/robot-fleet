@@ -1,0 +1,55 @@
+{
+  "format_version": 1,
+  "name": "Двомісна зарядна станція",
+  "grid": {
+    "width": 15,
+    "height": 11,
+    "obstacles": [
+      [3, 7], [3, 8], [4, 2], [4, 3], [4, 7], [4, 8], [5, 2], [5, 3],
+      [5, 7], [5, 8], [6, 2], [6, 3], [8, 5], [8, 6], [9, 5], [9, 6],
+      [10, 5], [10, 6], [11, 2], [11, 3], [12, 2], [12, 3]
+    ],
+    "chargers": [[0, 0], [1, 0], [14, 10]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [0, 1], "battery": 20},
+    {"id": "r2", "position": [1, 1], "battery": 24},
+    {"id": "r3", "position": [2, 0], "battery": 30},
+    {"id": "r4", "position": [7, 1], "battery": 100},
+    {"id": "r5", "position": [13, 7], "battery": 100},
+    {"id": "r6", "position": [11, 9], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [2, 3], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [3, 5], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [7, 3], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [9, 2], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [13, 4], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [12, 6], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [10, 8], "priority": 4, "service_duration": 1.5},
+    {"id": "t08", "position": [7, 8], "priority": 1, "service_duration": 2.5},
+    {"id": "t09", "position": [6, 9], "priority": 3, "service_duration": 2},
+    {"id": "t10", "position": [1, 8], "priority": 2, "service_duration": 3},
+    {"id": "t11", "position": [2, 6], "priority": 4, "service_duration": 1.5},
+    {"id": "t12", "position": [14, 8], "priority": 1, "service_duration": 2.5}
+  ],
+  "stations": [
+    {"station_id": "Два місця", "position": [0, 0], "slots": [[0, 0], [1, 0]], "capacity": 2, "charging_rate": 10},
+    {"station_id": "Резерв", "position": [14, 10], "slots": [[14, 10]], "capacity": 1, "charging_rate": 10}
+  ]
+}

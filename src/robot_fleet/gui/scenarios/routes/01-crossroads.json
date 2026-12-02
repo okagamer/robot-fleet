@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "name": "Вантажне перехрестя",
+  "grid": {
+    "width": 13,
+    "height": 13,
+    "obstacles": [
+      [2, 2], [2, 3], [2, 4], [2, 8], [2, 9], [2, 10], [3, 2], [3, 3],
+      [3, 4], [3, 8], [3, 9], [3, 10], [4, 2], [4, 3], [4, 4], [4, 8],
+      [4, 9], [4, 10], [8, 2], [8, 3], [8, 4], [8, 8], [8, 9], [8, 10],
+      [9, 2], [9, 3], [9, 4], [9, 8], [9, 9], [9, 10], [10, 2], [10, 3],
+      [10, 4], [10, 8], [10, 9], [10, 10]
+    ],
+    "chargers": [[0, 0], [12, 12]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [0, 6], "battery": 100},
+    {"id": "r2", "position": [6, 0], "battery": 100},
+    {"id": "r3", "position": [12, 6], "battery": 100},
+    {"id": "r4", "position": [6, 12], "battery": 100},
+    {"id": "r5", "position": [0, 1], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [6, 3], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [9, 0], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [12, 2], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [9, 6], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [12, 10], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [9, 12], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [3, 12], "priority": 4, "service_duration": 1.5},
+    {"id": "t08", "position": [3, 6], "priority": 1, "service_duration": 2.5},
+    {"id": "t09", "position": [0, 10], "priority": 3, "service_duration": 2},
+    {"id": "t10", "position": [6, 9], "priority": 2, "service_duration": 3}
+  ],
+  "stations": [
+    {"station_id": "Північ", "position": [0, 0], "slots": [[0, 0]], "capacity": 1, "charging_rate": 10},
+    {"station_id": "Південь", "position": [12, 12], "slots": [[12, 12]], "capacity": 1, "charging_rate": 10}
+  ]
+}

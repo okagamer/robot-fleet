@@ -1,0 +1,320 @@
+{
+  "format_version": 1,
+  "name": "Кільцевий об’їзд · 04",
+  "grid": {
+    "width": 16,
+    "height": 10,
+    "obstacles": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        6
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ],
+      [
+        15,
+        9
+      ]
+    ]
+  },
+  "config": {
+    "seed": 1904,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {
+      "id": "r1",
+      "position": [
+        6,
+        0
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r2",
+      "position": [
+        1,
+        6
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r3",
+      "position": [
+        4,
+        0
+      ],
+      "battery": 100
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t01",
+      "position": [
+        0,
+        2
+      ],
+      "priority": 2,
+      "service_duration": 1.5
+    },
+    {
+      "id": "t02",
+      "position": [
+        14,
+        3
+      ],
+      "priority": 3,
+      "service_duration": 2
+    },
+    {
+      "id": "t03",
+      "position": [
+        15,
+        3
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    },
+    {
+      "id": "t04",
+      "position": [
+        1,
+        8
+      ],
+      "priority": 1,
+      "service_duration": 1
+    },
+    {
+      "id": "t05",
+      "position": [
+        5,
+        2
+      ],
+      "priority": 2,
+      "service_duration": 1.5
+    },
+    {
+      "id": "t06",
+      "position": [
+        4,
+        2
+      ],
+      "priority": 3,
+      "service_duration": 2
+    },
+    {
+      "id": "t07",
+      "position": [
+        0,
+        5
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    },
+    {
+      "id": "t08",
+      "position": [
+        3,
+        9
+      ],
+      "priority": 1,
+      "service_duration": 1
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "Док",
+      "position": [
+        0,
+        0
+      ],
+      "capacity": 1,
+      "slots": [
+        [
+          0,
+          0
+        ]
+      ],
+      "charging_rate": 11
+    },
+    {
+      "station_id": "Резерв",
+      "position": [
+        15,
+        9
+      ],
+      "charging_rate": 10
+    }
+  ]
+}

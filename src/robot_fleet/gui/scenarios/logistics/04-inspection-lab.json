@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "name": "Лабораторний корпус",
+  "grid": {
+    "width": 14,
+    "height": 11,
+    "obstacles": [
+      [2, 2], [2, 3], [2, 6], [2, 7], [3, 2], [3, 3], [3, 6], [3, 7],
+      [4, 2], [4, 3], [4, 6], [4, 7], [6, 3], [6, 4], [6, 5], [6, 6],
+      [6, 7], [7, 3], [7, 4], [7, 5], [7, 6], [7, 7], [9, 2], [9, 3],
+      [9, 7], [9, 8], [10, 2], [10, 3], [10, 7], [10, 8], [11, 2], [11, 3],
+      [11, 7], [11, 8]
+    ],
+    "chargers": [[0, 0], [13, 10]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [0, 2], "battery": 100},
+    {"id": "r2", "position": [3, 5], "battery": 100},
+    {"id": "r3", "position": [8, 0], "battery": 100},
+    {"id": "r4", "position": [13, 8], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [5, 1], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [8, 4], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [12, 2], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [1, 8], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [5, 9], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [12, 6], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [7, 9], "priority": 4, "service_duration": 1.5}
+  ],
+  "stations": [
+    {"station_id": "Захід", "position": [0, 0], "slots": [[0, 0]], "capacity": 1, "charging_rate": 10},
+    {"station_id": "Схід", "position": [13, 10], "slots": [[13, 10]], "capacity": 1, "charging_rate": 10}
+  ],
+  "scheduled_events": [
+    {"at": 10, "kind": "TASK_ARRIVAL", "task": {"id": "t08", "position": [2, 9], "priority": 6, "service_duration": 2.5, "created_at": 10}},
+    {"at": 12, "kind": "TASK_ARRIVAL", "task": {"id": "t09", "position": [9, 5], "priority": 7, "service_duration": 2, "created_at": 12}}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "python": "3.14.10",
+  "matplotlib": "3.11.2",
+  "runs": 190,
+  "simulation_source_sha256": "bd90af2d17129e60f4c9b019e68b66b65d2faec600395dbe287cb5a17e7a6fb9",
+  "analysis_source_sha256": "03b4973f9193954dceaa4256374f381328243e0af2bdca389865ed307465c436",
+  "matrix": {
+    "primary": 160,
+    "robustness": 30,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "horizon_seconds": 600
+  },
+  "sum_of_concurrent_trial_wall_seconds": 2657.429461077976,
+  "csv_sha256": {
+    "paired_differences.csv": "275f97cb1d2963cd2ab61db36dc193c13d7e5a7684264193f4daea20db7680f5",
+    "primary.csv": "87615c7700b01c994a3ec8c178eeb7fc5092288a899ac61166ec4febf39606e4",
+    "robustness.csv": "087685db8f64eb0c23683293cdb5a399bfc2086082422b82dabb406994942542",
+    "trials.csv": "40af5bc5556332d02d9f0e2cc1acc2c0673408ffbaadb382c92f7e9053c3ba2d"
+  }
+}

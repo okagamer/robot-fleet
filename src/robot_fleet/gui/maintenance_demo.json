@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "name": "Повернення на обслуговування",
+  "grid": {"width": 10, "height": 6, "chargers": [[0, 0], [9, 5]]},
+  "config": {
+    "seed": 42, "tick_duration": 0.1, "robot_speed": 1.0, "motion": {"enabled": true},
+    "auction": {"bid_window": 0.6, "grant_timeout": 1, "retry_delay": 0.2, "renewal_margin": 1, "lease_duration": 5}
+  },
+  "robots": [
+    {"id": "r1", "position": [3, 1]},
+    {"id": "r2", "position": [8, 4]},
+    {"id": "r3", "position": [1, 4]}
+  ],
+  "tasks": [{"id": "t1", "position": [5, 1], "service_duration": 12}],
+  "scheduled_events": [
+    {"at": 4, "kind": "MAINTENANCE", "robot_id": "r1"},
+    {"at": 24, "kind": "TASK_ARRIVAL", "task": {"id": "t2", "position": [1, 1], "created_at": 24, "service_duration": 2}}
+  ]
+}

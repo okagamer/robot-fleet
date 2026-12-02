@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "name": "Заблокований вихід із дока · 10",
+  "grid": {
+    "width": 12,
+    "height": 13,
+    "obstacles": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        7
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "config": {
+    "seed": 2410,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {
+      "id": "r1",
+      "position": [
+        0,
+        0
+      ],
+      "battery": 20
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t01",
+      "position": [
+        7,
+        0
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "Док",
+      "position": [
+        0,
+        0
+      ],
+      "capacity": 1,
+      "slots": [
+        [
+          0,
+          0
+        ]
+      ],
+      "charging_rate": 11
+    }
+  ]
+}

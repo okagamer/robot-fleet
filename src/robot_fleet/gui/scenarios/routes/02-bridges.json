@@ -1,0 +1,53 @@
+{
+  "format_version": 1,
+  "name": "Два мости",
+  "grid": {
+    "width": 17,
+    "height": 10,
+    "obstacles": [
+      [2, 4], [2, 5], [3, 4], [3, 5], [4, 4], [4, 5], [7, 0], [7, 1],
+      [7, 4], [7, 5], [7, 8], [7, 9], [8, 0], [8, 1], [8, 4], [8, 5],
+      [8, 8], [8, 9], [9, 0], [9, 1], [9, 4], [9, 5], [9, 8], [9, 9],
+      [12, 3], [12, 4], [13, 3], [13, 4], [14, 3], [14, 4]
+    ],
+    "chargers": [[0, 0], [16, 9]]
+  },
+  "config": {
+    "seed": 42,
+    "tick_duration": 0.1,
+    "robot_speed": 2,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {"id": "r1", "position": [0, 2], "battery": 100},
+    {"id": "r2", "position": [1, 8], "battery": 100},
+    {"id": "r3", "position": [5, 0], "battery": 100},
+    {"id": "r4", "position": [12, 8], "battery": 100},
+    {"id": "r5", "position": [16, 2], "battery": 100}
+  ],
+  "tasks": [
+    {"id": "t01", "position": [5, 5], "priority": 3, "service_duration": 2},
+    {"id": "t02", "position": [4, 8], "priority": 2, "service_duration": 3},
+    {"id": "t03", "position": [6, 1], "priority": 4, "service_duration": 1.5},
+    {"id": "t04", "position": [2, 1], "priority": 1, "service_duration": 2.5},
+    {"id": "t05", "position": [6, 9], "priority": 3, "service_duration": 2},
+    {"id": "t06", "position": [11, 2], "priority": 2, "service_duration": 3},
+    {"id": "t07", "position": [15, 5], "priority": 4, "service_duration": 1.5},
+    {"id": "t08", "position": [16, 8], "priority": 1, "service_duration": 2.5},
+    {"id": "t09", "position": [11, 7], "priority": 3, "service_duration": 2},
+    {"id": "t10", "position": [14, 1], "priority": 2, "service_duration": 3}
+  ],
+  "stations": [
+    {"station_id": "Захід", "position": [0, 0], "slots": [[0, 0]], "capacity": 1, "charging_rate": 10},
+    {"station_id": "Схід", "position": [16, 9], "slots": [[16, 9]], "capacity": 1, "charging_rate": 10}
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "format_version": 1,
+  "name": "Складські проходи · 09",
+  "grid": {
+    "width": 17,
+    "height": 13,
+    "obstacles": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ],
+      [
+        16,
+        12
+      ]
+    ]
+  },
+  "config": {
+    "seed": 1709,
+    "tick_duration": 0.1,
+    "robot_speed": 3,
+    "motion": {
+      "enabled": true
+    },
+    "auction": {
+      "bid_window": 0.5,
+      "grant_timeout": 0.7,
+      "retry_delay": 0.2,
+      "lease_duration": 15,
+      "renewal_margin": 3
+    }
+  },
+  "robots": [
+    {
+      "id": "r1",
+      "position": [
+        14,
+        2
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r2",
+      "position": [
+        10,
+        12
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r3",
+      "position": [
+        0,
+        12
+      ],
+      "battery": 100
+    },
+    {
+      "id": "r4",
+      "position": [
+        15,
+        8
+      ],
+      "battery": 100
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t01",
+      "position": [
+        4,
+        10
+      ],
+      "priority": 3,
+      "service_duration": 2
+    },
+    {
+      "id": "t02",
+      "position": [
+        12,
+        0
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    },
+    {
+      "id": "t03",
+      "position": [
+        10,
+        11
+      ],
+      "priority": 1,
+      "service_duration": 1
+    },
+    {
+      "id": "t04",
+      "position": [
+        10,
+        0
+      ],
+      "priority": 2,
+      "service_duration": 1.5
+    },
+    {
+      "id": "t05",
+      "position": [
+        16,
+        7
+      ],
+      "priority": 3,
+      "service_duration": 2
+    },
+    {
+      "id": "t06",
+      "position": [
+        11,
+        11
+      ],
+      "priority": 4,
+      "service_duration": 2.5
+    },
+    {
+      "id": "t07",
+      "position": [
+        8,
+        1
+      ],
+      "priority": 1,
+      "service_duration": 1
+    },
+    {
+      "id": "t08",
+      "position": [
+        9,
+        6
+      ],
+      "priority": 2,
+      "service_duration": 1.5
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "Док",
+      "position": [
+        0,
+        0
+      ],
+      "capacity": 1,
+      "slots": [
+        [
+          0,
+          0
+        ]
+      ],
+      "charging_rate": 10
+    },
+    {
+      "station_id": "Резерв",
+      "position": [
+        16,
+        12
+      ],
+      "charging_rate": 10
+    }
+  ]
+}

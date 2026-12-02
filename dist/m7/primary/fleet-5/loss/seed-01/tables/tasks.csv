@@ -1,0 +1,8 @@
+run_id,task_id,status,assigned_robot,created_at,assigned_at,started_at,completed_at,attempts,waiting_seconds,completion_seconds,censored
+loss-1-m4-0,t01,COMPLETED,r01,0.0,4.0,5.0,145.0,1,4.0,145.0,0
+loss-1-m4-0,t02,COMPLETED,r02,0.0,10.0,12.0,36.0,1,10.0,36.0,0
+loss-1-m4-0,t03,COMPLETED,r04,0.0,19.0,22.0,58.0,1,19.0,58.0,0
+loss-1-m4-0,t04,COMPLETED,r05,65,70.0,72.0,127.0,1,5.0,62.0,0
+loss-1-m4-0,t05,COMPLETED,r04,108,112.0,118.0,164.0,1,4.0,56.0,0
+loss-1-m4-0,t06,COMPLETED,r03,180,186.0,190.0,220.0,1,6.0,40.0,0
+loss-1-m4-0,t07,COMPLETED,r03,300,314.0,320.0,356.0,1,14.0,56.0,0

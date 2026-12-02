@@ -1,0 +1,429 @@
+{
+  "commands": [],
+  "recoveries": [],
+  "run_id": "suite-002-m4-0",
+  "scenario": {
+    "config": {
+      "auction": {
+        "aging_interval": 30.0,
+        "bid_window": 0.5,
+        "grant_timeout": 0.7,
+        "lease_duration": 15,
+        "renewal_margin": 3,
+        "retry_delay": 0.2,
+        "weights": {
+          "distance": 1.0,
+          "energy": 1.0,
+          "workload": 1.0
+        }
+      },
+      "charging": {
+        "charge_seek_threshold": 35.0,
+        "critical_battery_threshold": 15.0,
+        "enabled": true,
+        "minimum_bid_battery": 25.0,
+        "occupancy_penalty": 3.0,
+        "queue_penalty": 2.0,
+        "resume_work_threshold": 80.0
+      },
+      "communication": {
+        "jitter": 0.0,
+        "latency": 0.0,
+        "mailbox_capacity": 256,
+        "packet_loss": 0.0,
+        "radius": null
+      },
+      "default_service_duration": 5.0,
+      "energy": {
+        "charging_per_second": 5.0,
+        "idle_per_second": 0.01,
+        "low_battery_percent": 25.0,
+        "movement_per_cell": 0.5,
+        "reserve_percent": 15.0,
+        "restore_percent": 50.0,
+        "working_per_second": 0.1
+      },
+      "motion": {
+        "aging_interval_ticks": 5,
+        "blocked_after_ticks": 200,
+        "deadlock_after_ticks": 20,
+        "enabled": true,
+        "max_substeps": 64,
+        "replan_after_wait_ticks": 10,
+        "yield_hold_ticks": 5
+      },
+      "replan_after_ticks": 10,
+      "robot_speed": 2,
+      "seed": 42,
+      "speed": 1.0,
+      "tick_duration": 0.1
+    },
+    "format_version": 1,
+    "grid": {
+      "chargers": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          11
+        ]
+      ],
+      "height": 12,
+      "obstacles": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ]
+      ],
+      "width": 17
+    },
+    "name": "\u0421\u043a\u043b\u0430\u0434 \u0437\u0456 \u0441\u0442\u0435\u043b\u0430\u0436\u0430\u043c\u0438",
+    "robots": [
+      {
+        "battery": 100,
+        "id": "r1",
+        "position": [
+          0,
+          1
+        ]
+      },
+      {
+        "battery": 100,
+        "id": "r2",
+        "position": [
+          0,
+          9
+        ]
+      },
+      {
+        "battery": 100,
+        "id": "r3",
+        "position": [
+          5,
+          1
+        ]
+      },
+      {
+        "battery": 100,
+        "id": "r4",
+        "position": [
+          9,
+          10
+        ]
+      },
+      {
+        "battery": 100,
+        "id": "r5",
+        "position": [
+          14,
+          2
+        ]
+      },
+      {
+        "battery": 100,
+        "id": "r6",
+        "position": [
+          16,
+          9
+        ]
+      }
+    ],
+    "stations": [
+      {
+        "capacity": 1,
+        "charging_rate": 10,
+        "position": [
+          0,
+          0
+        ],
+        "slots": [
+          [
+            0,
+            0
+          ]
+        ],
+        "station_id": "\u041f\u0456\u0432\u043d\u0456\u0447"
+      },
+      {
+        "capacity": 1,
+        "charging_rate": 10,
+        "position": [
+          16,
+          11
+        ],
+        "slots": [
+          [
+            16,
+            11
+          ]
+        ],
+        "station_id": "\u041f\u0456\u0432\u0434\u0435\u043d\u044c"
+      }
+    ],
+    "tasks": [
+      {
+        "created_at": 0.0,
+        "id": "t01",
+        "position": [
+          2,
+          2
+        ],
+        "priority": 3,
+        "service_duration": 2
+      },
+      {
+        "created_at": 0.0,
+        "id": "t02",
+        "position": [
+          5,
+          3
+        ],
+        "priority": 2,
+        "service_duration": 3
+      },
+      {
+        "created_at": 0.0,
+        "id": "t03",
+        "position": [
+          9,
+          4
+        ],
+        "priority": 4,
+        "service_duration": 1.5
+      },
+      {
+        "created_at": 0.0,
+        "id": "t04",
+        "position": [
+          14,
+          5
+        ],
+        "priority": 1,
+        "service_duration": 2.5
+      },
+      {
+        "created_at": 0.0,
+        "id": "t05",
+        "position": [
+          16,
+          1
+        ],
+        "priority": 3,
+        "service_duration": 2
+      },
+      {
+        "created_at": 0.0,
+        "id": "t06",
+        "position": [
+          2,
+          6
+        ],
+        "priority": 2,
+        "service_duration": 3
+      },
+      {
+        "created_at": 0.0,
+        "id": "t07",
+        "position": [
+          6,
+          8
+        ],
+        "priority": 4,
+        "service_duration": 1.5
+      },
+      {
+        "created_at": 0.0,
+        "id": "t08",
+        "position": [
+          10,
+          9
+        ],
+        "priority": 1,
+        "service_duration": 2.5
+      },
+      {
+        "created_at": 0.0,
+        "id": "t09",
+        "position": [
+          13,
+          10
+        ],
+        "priority": 3,
+        "service_duration": 2
+      },
+      {
+        "created_at": 0.0,
+        "id": "t10",
+        "position": [
+          16,
+          7
+        ],
+        "priority": 2,
+        "service_duration": 3
+      },
+      {
+        "created_at": 0.0,
+        "id": "t11",
+        "position": [
+          4,
+          10
+        ],
+        "priority": 4,
+        "service_duration": 1.5
+      },
+      {
+        "created_at": 0.0,
+        "id": "t12",
+        "position": [
+          8,
+          5
+        ],
+        "priority": 1,
+        "service_duration": 2.5
+      }
+    ]
+  },
+  "timing_warnings": []
+}

@@ -1,0 +1,545 @@
+{
+  "m7_source": "dist/m7/analysis/trials.csv",
+  "m7_sha256": "40af5bc5556332d02d9f0e2cc1acc2c0673408ffbaadb382c92f7e9053c3ba2d",
+  "m7_paired": {
+    "latency": {
+      "3": {
+        "n": 10,
+        "mean": 7.3,
+        "sd": 2.888675205772439,
+        "min": 3.0,
+        "max": 10.0
+      },
+      "5": {
+        "n": 10,
+        "mean": 4.2,
+        "sd": 0.4216370213557839,
+        "min": 3.5,
+        "max": 5.0
+      },
+      "10": {
+        "n": 10,
+        "mean": 4.6,
+        "sd": 0.21081851067789195,
+        "min": 4.5,
+        "max": 5.0
+      },
+      "20": {
+        "n": 10,
+        "mean": 4.7,
+        "sd": 0.48304589153964794,
+        "min": 4.0,
+        "max": 5.5
+      }
+    },
+    "loss": {
+      "3": {
+        "n": 10,
+        "mean": 5.8,
+        "sd": 2.8693785622209793,
+        "min": 0.0,
+        "max": 8.0
+      },
+      "5": {
+        "n": 10,
+        "mean": 6.2,
+        "sd": 4.263540521418529,
+        "min": 0.0,
+        "max": 13.0
+      },
+      "10": {
+        "n": 10,
+        "mean": -0.3,
+        "sd": 5.442630083169553,
+        "min": -7.5,
+        "max": 10.0
+      },
+      "20": {
+        "n": 10,
+        "mean": 6.9,
+        "sd": 6.556591255285698,
+        "min": 0.0,
+        "max": 21.0
+      }
+    }
+  },
+  "m7_baseline": {
+    "sizes": [
+      3,
+      5,
+      10,
+      20
+    ],
+    "distance": [
+      20.0,
+      21.0,
+      13.0,
+      9.0
+    ],
+    "utilization_pct": [
+      21.444444444444443,
+      12.9,
+      6.333333333333334,
+      3.125
+    ],
+    "median_wall_seconds": [
+      5.724495501999627,
+      7.519555191000109,
+      13.379989220499738,
+      33.02196998199997
+    ]
+  },
+  "m7_failure_trace": {
+    "baseline": {
+      "path": "dist/m7/primary/fleet-5/baseline/seed-00/tables/tasks.csv",
+      "tasks": [
+        {
+          "run_id": "baseline-0-m4-0",
+          "task_id": "t01",
+          "status": "COMPLETED",
+          "assigned_robot": "r01",
+          "created_at": "0.0",
+          "assigned_at": "4.0",
+          "started_at": "5.0",
+          "completed_at": "145.0",
+          "attempts": "1",
+          "waiting_seconds": "4.0",
+          "completion_seconds": "145.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "baseline-0-m4-0",
+          "task_id": "t02",
+          "status": "COMPLETED",
+          "assigned_robot": "r02",
+          "created_at": "0.0",
+          "assigned_at": "9.0",
+          "started_at": "11.0",
+          "completed_at": "35.0",
+          "attempts": "1",
+          "waiting_seconds": "9.0",
+          "completion_seconds": "35.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "baseline-0-m4-0",
+          "task_id": "t03",
+          "status": "COMPLETED",
+          "assigned_robot": "r03",
+          "created_at": "0.0",
+          "assigned_at": "14.0",
+          "started_at": "15.0",
+          "completed_at": "51.0",
+          "attempts": "1",
+          "waiting_seconds": "14.0",
+          "completion_seconds": "51.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "baseline-0-m4-0",
+          "task_id": "t04",
+          "status": "COMPLETED",
+          "assigned_robot": "r05",
+          "created_at": "65",
+          "assigned_at": "70.0",
+          "started_at": "72.0",
+          "completed_at": "127.0",
+          "attempts": "1",
+          "waiting_seconds": "5.0",
+          "completion_seconds": "62.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "baseline-0-m4-0",
+          "task_id": "t05",
+          "status": "COMPLETED",
+          "assigned_robot": "r04",
+          "created_at": "108",
+          "assigned_at": "112.0",
+          "started_at": "119.0",
+          "completed_at": "164.0",
+          "attempts": "1",
+          "waiting_seconds": "4.0",
+          "completion_seconds": "56.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "baseline-0-m4-0",
+          "task_id": "t06",
+          "status": "COMPLETED",
+          "assigned_robot": "r02",
+          "created_at": "180",
+          "assigned_at": "184.0",
+          "started_at": "189.0",
+          "completed_at": "219.0",
+          "attempts": "1",
+          "waiting_seconds": "4.0",
+          "completion_seconds": "39.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "baseline-0-m4-0",
+          "task_id": "t07",
+          "status": "COMPLETED",
+          "assigned_robot": "r03",
+          "created_at": "300",
+          "assigned_at": "304.0",
+          "started_at": "307.0",
+          "completed_at": "343.0",
+          "attempts": "1",
+          "waiting_seconds": "4.0",
+          "completion_seconds": "43.0",
+          "censored": "0"
+        }
+      ]
+    },
+    "failure": {
+      "path": "dist/m7/primary/fleet-5/failure/seed-00/tables/tasks.csv",
+      "tasks": [
+        {
+          "run_id": "failure-0-m4-0",
+          "task_id": "t01",
+          "status": "ASSIGNED",
+          "assigned_robot": "r03",
+          "created_at": "0.0",
+          "assigned_at": "140.0",
+          "started_at": "",
+          "completed_at": "",
+          "attempts": "2",
+          "waiting_seconds": "8.0",
+          "completion_seconds": "",
+          "censored": "1"
+        },
+        {
+          "run_id": "failure-0-m4-0",
+          "task_id": "t02",
+          "status": "COMPLETED",
+          "assigned_robot": "r02",
+          "created_at": "0.0",
+          "assigned_at": "9.0",
+          "started_at": "11.0",
+          "completed_at": "35.0",
+          "attempts": "1",
+          "waiting_seconds": "9.0",
+          "completion_seconds": "35.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "failure-0-m4-0",
+          "task_id": "t03",
+          "status": "COMPLETED",
+          "assigned_robot": "r03",
+          "created_at": "0.0",
+          "assigned_at": "14.0",
+          "started_at": "15.0",
+          "completed_at": "51.0",
+          "attempts": "1",
+          "waiting_seconds": "14.0",
+          "completion_seconds": "51.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "failure-0-m4-0",
+          "task_id": "t04",
+          "status": "COMPLETED",
+          "assigned_robot": "r05",
+          "created_at": "65",
+          "assigned_at": "70.0",
+          "started_at": "72.0",
+          "completed_at": "127.0",
+          "attempts": "1",
+          "waiting_seconds": "5.0",
+          "completion_seconds": "62.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "failure-0-m4-0",
+          "task_id": "t05",
+          "status": "COMPLETED",
+          "assigned_robot": "r04",
+          "created_at": "108",
+          "assigned_at": "112.0",
+          "started_at": "119.0",
+          "completed_at": "164.0",
+          "attempts": "1",
+          "waiting_seconds": "4.0",
+          "completion_seconds": "56.0",
+          "censored": "0"
+        },
+        {
+          "run_id": "failure-0-m4-0",
+          "task_id": "t06",
+          "status": "WAITING",
+          "assigned_robot": "",
+          "created_at": "180",
+          "assigned_at": "",
+          "started_at": "",
+          "completed_at": "",
+          "attempts": "0",
+          "waiting_seconds": "420.0",
+          "completion_seconds": "",
+          "censored": "1"
+        },
+        {
+          "run_id": "failure-0-m4-0",
+          "task_id": "t07",
+          "status": "WAITING",
+          "assigned_robot": "",
+          "created_at": "300",
+          "assigned_at": "",
+          "started_at": "",
+          "completed_at": "",
+          "attempts": "0",
+          "waiting_seconds": "300.0",
+          "completion_seconds": "",
+          "censored": "1"
+        }
+      ]
+    }
+  },
+  "suite_sources": [
+    "results/fleet-suite-20261128-134936-e3b074",
+    "results/fleet-parallel.qOF3gT"
+  ],
+  "suite_statuses": {
+    "COMPLETED": 89,
+    "TIME_LIMIT": 8,
+    "BLOCKED": 3
+  },
+  "suite_groups": {
+    "Логістика": {
+      "statuses": {
+        "COMPLETED": 4
+      },
+      "completed": 45,
+      "planned": 45,
+      "median_elapsed": 16.65,
+      "conflicts": 20,
+      "charging_sessions": 0,
+      "reassignments": 0
+    },
+    "Маршрути й перешкоди": {
+      "statuses": {
+        "COMPLETED": 4
+      },
+      "completed": 39,
+      "planned": 39,
+      "median_elapsed": 23.45,
+      "conflicts": 117,
+      "charging_sessions": 0,
+      "reassignments": 0
+    },
+    "Заряджання, відмови й нові завдання": {
+      "statuses": {
+        "COMPLETED": 4
+      },
+      "completed": 44,
+      "planned": 44,
+      "median_elapsed": 24.25,
+      "conflicts": 11,
+      "charging_sessions": 6,
+      "reassignments": 1
+    },
+    "Складські проходи": {
+      "statuses": {
+        "COMPLETED": 11
+      },
+      "completed": 65,
+      "planned": 65,
+      "median_elapsed": 10.3,
+      "conflicts": 51,
+      "charging_sessions": 0,
+      "reassignments": 0
+    },
+    "Перехрестя": {
+      "statuses": {
+        "COMPLETED": 11
+      },
+      "completed": 65,
+      "planned": 65,
+      "median_elapsed": 9.1,
+      "conflicts": 80,
+      "charging_sessions": 0,
+      "reassignments": 0
+    },
+    "Кільцевий об’їзд": {
+      "statuses": {
+        "COMPLETED": 11
+      },
+      "completed": 65,
+      "planned": 65,
+      "median_elapsed": 12.4,
+      "conflicts": 80,
+      "charging_sessions": 0,
+      "reassignments": 0
+    },
+    "Змійка": {
+      "statuses": {
+        "COMPLETED": 11
+      },
+      "completed": 65,
+      "planned": 65,
+      "median_elapsed": 13.8,
+      "conflicts": 237,
+      "charging_sessions": 0,
+      "reassignments": 0
+    },
+    "Заряджання": {
+      "statuses": {
+        "COMPLETED": 11
+      },
+      "completed": 65,
+      "planned": 65,
+      "median_elapsed": 20.6,
+      "conflicts": 132,
+      "charging_sessions": 33,
+      "reassignments": 0
+    },
+    "Нові завдання": {
+      "statuses": {
+        "COMPLETED": 11
+      },
+      "completed": 98,
+      "planned": 98,
+      "median_elapsed": 17.3,
+      "conflicts": 50,
+      "charging_sessions": 0,
+      "reassignments": 0
+    },
+    "Відмова й відновлення": {
+      "statuses": {
+        "COMPLETED": 11
+      },
+      "completed": 65,
+      "planned": 65,
+      "median_elapsed": 21.1,
+      "conflicts": 10,
+      "charging_sessions": 0,
+      "reassignments": 11
+    },
+    "Граничні випадки": {
+      "statuses": {
+        "TIME_LIMIT": 8,
+        "BLOCKED": 3
+      },
+      "completed": 22,
+      "planned": 51,
+      "median_elapsed": null,
+      "conflicts": 34,
+      "charging_sessions": 3,
+      "reassignments": 0
+    }
+  },
+  "suite_totals": {
+    "matched": 100,
+    "completed": 638,
+    "planned": 667
+  },
+  "suite_equal_files_sha256": {
+    "report.html": "a71211fa83630810b57ebae346e2a9f3e3aaf5bd9d3d7cd1b673897377bda117",
+    "suite.json": "6b3b09e1493db03fe3caa9fdc89eb06d4cd3d6c0c98c7226fcdc02a013ae79cb",
+    "runs.csv": "74fb86bbc08a29ffd80b79e0db01a9d69e7a4cf81a3432448c03db3d3f9ddeaf",
+    "tasks.csv": "963945afff2b9f061dff0d2276da2a47cbd558002708229d6c909b3c821b1a10",
+    "robots.csv": "0a33676f62021e5506c4c4c510fbfce2168951131127d4e8bbab8702481f4bd4",
+    "metadata/run-0001.json": "8798ea7eb2c7aba6a94a106c50edcbce7f501d5ccef8b91b9282d70588415c39",
+    "metadata/run-0002.json": "8d82304be207f0a3162cea209865646836788b30736acee9f29e2564465bbea2",
+    "metadata/run-0003.json": "dd1818538d63f48888f68d4429f24fef1f67f9c1ffebdc7844942aea0023a873",
+    "metadata/run-0004.json": "f5a448eb8bdab98b1167a1da2f2955cf0af3dd52dde78fd71825726a420a5e38",
+    "metadata/run-0005.json": "2f97f94d6e0fe2eb23b060f1e93bed6b623f6324e28650d978b09bd2991f702e",
+    "metadata/run-0006.json": "f426efb9729339b968ab9c316a0858ef167b77f480c04f8ab4344dc38385c864",
+    "metadata/run-0007.json": "b3bc6af0428cce1624519ee0cccf4e6343817fcb522ee2e6da3e4e4e86bd3863",
+    "metadata/run-0008.json": "fa3bf014ea8d915364ef9f9d91e03e15fa74163e1a1f8449d8af770f6fa452a3",
+    "metadata/run-0009.json": "2665625cdfca40d1d3f685a8b5be61fa58aaaf8ba79bada8010b410705b72498",
+    "metadata/run-0010.json": "f494cf0e6ca836a70de54d320dcd056229b36b4bebefd1266717239e0ead3d7a",
+    "metadata/run-0011.json": "9a1c3d08827f226e727a580a907cf55d9f3a3bf06603cd3f07661ea67725ac52",
+    "metadata/run-0012.json": "d166188dfcfa7560a4ea6984bbf7b16dde4402b758e78ee897965772c339b599",
+    "metadata/run-0013.json": "77d4e169bb05eb9f5b6893fa3b50cc824c35ee757cb82324f8e6706a590eaa3c",
+    "metadata/run-0014.json": "bd180d02e543e93a534dccc94ef7d478905b1744b86fb74b1a35294f09567af1",
+    "metadata/run-0015.json": "b30d85e75311a58f671be8a43312a7c23536475ef265f5182e42593d6ee82ad4",
+    "metadata/run-0016.json": "71ea65d698ce143fc0cf430ba5928c87d861449f5e729182e81d468b1541d3ec",
+    "metadata/run-0017.json": "b2e33b73e8ddbca8f90f19143493f9c20924894ca15c04d8a77ce27d28474344",
+    "metadata/run-0018.json": "6e33aced4c15134b626e04025e39af4cecd1bba62ab1eddcfbea4d538781d277",
+    "metadata/run-0019.json": "77c72142cd00096dbc0a8416737e99fabf9a6e4a9f41ae836386c0dca744ad10",
+    "metadata/run-0020.json": "0f41d7e9e34cca1978cb8c10415d8bddf8d54d151ed6a269a2fc969a4e32a420",
+    "metadata/run-0021.json": "8dafca49a6f09a533e4b3d1b0b94aea8622c65b31613c0c323e8fa9c206b74a6",
+    "metadata/run-0022.json": "3dbee6cf7a22d2f748313cb5281ab2f80208673fd7135b5d6d918c2c19ed68c6",
+    "metadata/run-0023.json": "5175d1c3a9446b75dd1f9947a997219cb1d608ac6560bb9d02270dcc6db74444",
+    "metadata/run-0024.json": "a920464f52c9a0dbc8f09a96c46a3748c9e8a3cad72aedf793a06b3135a78e64",
+    "metadata/run-0025.json": "6cb1100c3f5ca7b58ef55b0fb2f7382ad054c0491c82cd2c427ffcc82f6da1d5",
+    "metadata/run-0026.json": "a400ef24b8d7fcce770df54af219c1aaf9fb86f64d4ed0571511d85eab45fff7",
+    "metadata/run-0027.json": "cc39472095893c94087c535df981a70b05f79f495e5829763732040f50d7ef29",
+    "metadata/run-0028.json": "36277adf1598e26a0eff0da625fea8552e583d9023171dd7bd49685120595034",
+    "metadata/run-0029.json": "c3c361507c834a8869f0785635c50c0e2b30b0c82cb3101dbafcc49a5ce99404",
+    "metadata/run-0030.json": "39e233f123a83b12bfed7c9aaac6d5b87fd8680677c0e265433af13871a46e9d",
+    "metadata/run-0031.json": "06d1e963e8c643490a8c47c9e6ee4bd8ee68f274f5c13846b1e3a41c31be3ebd",
+    "metadata/run-0032.json": "537e1dc421e0879d3233c52a1fc117c3fe72747e8dfb8d611ef9ece147a1f929",
+    "metadata/run-0033.json": "1180ba3c01408e1fd0dad5949834cb5eee1244af67b91a04a68caa8a3eb97449",
+    "metadata/run-0034.json": "598b3c82686f0229e0310a78b2561989aefc1bf93fe64a9bfa6fd41a36e63ae8",
+    "metadata/run-0035.json": "afadc83037b274893f967824cde5e2ab09a99dd8551c3c8548ec743e03abacf2",
+    "metadata/run-0036.json": "130bb07f8002fe5e88b5a8385a1280515397451c3f6bd3e82d8c8c27500d0a46",
+    "metadata/run-0037.json": "e3c910e2f92e9e79ac0f42de903635347b5bf2d4c31e8a88f3dccccb13f83fe7",
+    "metadata/run-0038.json": "368ff2a30aec536b764c61133e5f735d9209ce8a0de01124f15b13a56199a51d",
+    "metadata/run-0039.json": "6c17806053676370bb8e5ed4130b8f4a955feeede79ca14ee79153eeb383208f",
+    "metadata/run-0040.json": "d5f6a3f25d1442921cb4f4372c6bb61e5430d42f84d1ba28a4c9484a8c8fa028",
+    "metadata/run-0041.json": "a856bc32d59eb78cb311a6c088d71bdf916a46b48c8a913ef7ccc01122b085ad",
+    "metadata/run-0042.json": "e08edd2611aa3693e77a0c9d333dad44f61d8877c66ab5c7db9105ca1cb2ac6f",
+    "metadata/run-0043.json": "441cfe53459d62573ec085fb3e3c8b7f8e333cb5538de94a5d42d0cca3343ee8",
+    "metadata/run-0044.json": "3c2a6cf9795a50d2e21c23a7e165d09ffbc484c52c435c5a1be4425f5de06a93",
+    "metadata/run-0045.json": "cbc565ecbf74cdbc040e97bab377ed025910aa64df8937f839655d4067af7c24",
+    "metadata/run-0046.json": "a7073d83cca4f9cd25b42a842d0a3a81181b3b3d0aa5b361ccb13f72c954ec81",
+    "metadata/run-0047.json": "faacd84dc9c9ff05768ab860c1b007901845ca5cfc6c4464045bcb3a5374272c",
+    "metadata/run-0048.json": "6d87f625d26b63fd0cd526adc14982f73908a175304d702d4f137de56e8f523a",
+    "metadata/run-0049.json": "a356f134fccc7dd3e6179335acc9883dfd2fca1c40409f8da56e11304e94662b",
+    "metadata/run-0050.json": "8c974aa230ec8610c0126e088193d4ae81c17cb8f5b8ddc75e9fac95a0ae9b34",
+    "metadata/run-0051.json": "bb4dc0fc85f558a487041332880972864c0aa28fe0f0fc4e67315cfcd15491aa",
+    "metadata/run-0052.json": "e261647c56e3b1579ed387c09542fbc77551e3f1d75cf49b64b4be852ea82782",
+    "metadata/run-0053.json": "c3408ad1458e662d5012be7fe22884e0e0787d427ba0861e5c29d52268f8e85a",
+    "metadata/run-0054.json": "3332d8d74d074a43d772ed10e7735a58cd4ebb6422de137d7ff939ef6328442e",
+    "metadata/run-0055.json": "00b429670fef1a8e9643da6379ffd668a6ed50d37879311d735c243f5b129a06",
+    "metadata/run-0056.json": "9e773e71fee4658a5174036152a231b2dd63f7fe72a3f56799908ae81d6e3109",
+    "metadata/run-0057.json": "797bee8fbd99d096acd47d08839cef35d0345b8435c9c9fe89b52e6fa90c32a0",
+    "metadata/run-0058.json": "4619d021ebfc7b33f09659db13a210ed865727cc9995b1ffd0310fc2f2bfc9f9",
+    "metadata/run-0059.json": "483a319281d8f87e879f263d05c72eb33a929f59c0ed7fa945b8d09678875ba4",
+    "metadata/run-0060.json": "172d67c1cf64bd7feb43b892ef71ab45d6dc56b581d64473d1d411a2e9d16853",
+    "metadata/run-0061.json": "2d1df92d18d69236b6b950721493d34f398613e74b965dd181f8d4ea52d775d0",
+    "metadata/run-0062.json": "8f36299d34a8e5629f32e63d5dd633e14cc6cca916cbf55de448f8ea3774d016",
+    "metadata/run-0063.json": "d64a2eb03d4bdb6e21c723961cf945c87f83e4c5880702fa2c4169de0b08dfa2",
+    "metadata/run-0064.json": "8cdf8915162d78537e0a4110347318218ae33512c8bcea42af1054fe0e8d75ef",
+    "metadata/run-0065.json": "56529d59fe4426219aef524e2a590b89c4c4613cda2b399fad8efdcd19a87419",
+    "metadata/run-0066.json": "1d944decea882b4f18bcd294bfb2e3a8bd548d14c7fb093615391b87c8382a7c",
+    "metadata/run-0067.json": "f5b7a848a5a4ce2b21713c689ef733e24b39bed40974f1c05249cdb00928960c",
+    "metadata/run-0068.json": "97087c58c5052901bf8c1296349314a46595dbaf5ecf3d9bf92f9d324034970f",
+    "metadata/run-0069.json": "c49d2ef794967a60f18cff57a8d148a81b3f7c3c66626800858824d1e619fd8b",
+    "metadata/run-0070.json": "a97c1cdddb11d6ec0915ca24ebd6a1586795780dd660fa9b335d9e5954c510a0",
+    "metadata/run-0071.json": "ada358c024179c072038aa35e36b188e51514d273aed23117eae801b44556d7c",
+    "metadata/run-0072.json": "b735c7ba87b1bb70d94149230c44cd8b44b9eb77e231195cebb3b033c296172f",
+    "metadata/run-0073.json": "40c86dc1694d1d665f91d6e2220db7e9b45f49f391eaa6be04da7ca12f47e55e",
+    "metadata/run-0074.json": "bbc597c56751dab597618862b3658f0086c16be1e034d0d1a5dbfa5ce3c22ee5",
+    "metadata/run-0075.json": "c8a47dfd6f3caed1240f1d743e60a5d558ae06093710914065cc036786aa0fe8",
+    "metadata/run-0076.json": "fb882cf7555bf5a4b29c8bfa6728620d68668cd9c8e9787884e0b67fd558b33d",
+    "metadata/run-0077.json": "72ecb053f14d936ae53270192dc65dacd124998026d3442070b964e3fe9c0619",
+    "metadata/run-0078.json": "5f01c7aa99297310445f8f545a7a1dceae03edd5e476acd9ebbaeaaffac852e5",
+    "metadata/run-0079.json": "05ead5f82d1ccb652200b066a56dc2d6f0aba7f774c099323e83173a5b2edb30",
+    "metadata/run-0080.json": "f0bc7441b9451e0836dacc6eefd03302a470aac57f27b324ca51a16258547b4b",
+    "metadata/run-0081.json": "1a44add5e4199883e8e083881329574d3e1fefd71ea241c37216f15c2ac468d1",
+    "metadata/run-0082.json": "e28a57c85333db94ca439487effae47bf81cbc37030228c489905e5eee045aa9",
+    "metadata/run-0083.json": "d1016e6a65d2a8bfcc5234b1ed45cf36982cec7886c69a6133a1ef28a63e5c24",
+    "metadata/run-0084.json": "9a739939ee48c7dd6ad5f3794e689deb30d3cb49fadf34cbf0a7317f7b02df87",
+    "metadata/run-0085.json": "11d8e37d68b08a695f4c261165afbcaa4591c3bca2491b59f2337d1f72e4d228",
+    "metadata/run-0086.json": "773d43da49e5a5a0727ce3c6796249fbfc9fd5fe87f1718ae86e74ef90f2f8f8",
+    "metadata/run-0087.json": "95fa6576cc3a806bde05368c23ca4049805d3ac2906284789853a9fd1030c115",
+    "metadata/run-0088.json": "1aef350a0913dacc06ae299829986fa4a1883d9292edb4ee3b4ca09db4add78c",
+    "metadata/run-0089.json": "d0009b7136958f1f10c0958497b6c94371c81fd40dde5a6d9780420c88c1add9",
+    "metadata/run-0090.json": "e7c24ea3c33c49edbd0ab570d93a72035a2c8a4cc0b2a97fdebdc947f8853b38",
+    "metadata/run-0091.json": "c9644979da1f5046c0ec6e7d20d60342f5bd60c5f729617dd71b69c795560796",
+    "metadata/run-0092.json": "5a1b8c799db6cee5b362d445c91ff92e45a1e17fe8312b0b080d03b622f71410",
+    "metadata/run-0093.json": "be84f29230cef900dccad7c0b050d9139a77305b8f5b88d8a19dc74358b067ab",
+    "metadata/run-0094.json": "e89707d9451dba8b0eb1b1df1284c8ae7bd5568aa3b263f337d334f2a308ca47",
+    "metadata/run-0095.json": "bf529b1d8a0ab7f8261c74480b85977b54bbb899f46067abfd99c9de5fceaf81",
+    "metadata/run-0096.json": "71f83c30fbf8668d960e722f082a1ac3f1f712e9bb077fe537b0993696bcbf98",
+    "metadata/run-0097.json": "1037a0094e02d1f64715eccac1213d61ff9fa99a7132fb8f49b0c7cbe0a4d0eb",
+    "metadata/run-0098.json": "35030266f2f1b041cf45f36829ff7cfae74fbe5dca48ef0f6b68afc7cd62bc45",
+    "metadata/run-0099.json": "9de7c92d8ade7236469baffd74a25344ac5971c6537c63694b91e680d7e2858f",
+    "metadata/run-0100.json": "9aae5c5bde0f9e7080c8f4067dadf847e9a355236bf1dd7a38a0e7b7cf7eca7f"
+  }
+}
